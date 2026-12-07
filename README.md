@@ -60,6 +60,10 @@ This action has the following options:
 
 * __prComment__: on pull requests, write a comment with a short summary of the results, and update it on each new run. Default is `false`. This needs `pull-requests: write` permission in your workflow. On PRs from forks, the token is read-only, and the comment is skipped with a warning.
 
+
+![Usage screenshot](img.png)
+
+
 The job summary of the action shows an overview of the results, the found faults per category and endpoint, and the code of the generated tests.
 This requires a version of _EvoMaster_ that writes `wfc-summary.cjs` next to `report.json` (which is not done if `--writeWFCReportExcludeWebApp true` is used). 
 With older versions, only the number of found faults is reported.
@@ -77,8 +81,6 @@ In this example, we used the arguments:
 
 ## New Features
 
-At the time of writing, this is a first version of this new GitHub Action.
-Several new features will be added in the next coming months. 
 If there is any important feature you think it is missing, please let us know by creating a new post on the [Discussions page](https://github.com/WebFuzzing/evomaster-action/discussions).
 
 ## For Developers
